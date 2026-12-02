@@ -28,5 +28,11 @@
   80,
   91
  ],
- "iconTwoLines": true
+ "iconTwoLines": true,
+ "logo": "seal_wax.png",
+ "logoGradient": [
+  "#ff8a70",
+  "#f26450",
+  "#e04a3c"
+ ]
 }
